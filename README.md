@@ -8,7 +8,7 @@ Currently working as an Intern at **SAMEER**, where I'm gaining practical indust
 
 ### 🚀 About Me
 - 🎓 BE in Artificial Intelligence & Machine Learning
-- 💼 Intern at SAMEER
+- 💼 Intern at SAMEER [IIT BOMBAY]
 - 🤖 Interested in Machine Learning, Data Science and AI
 - 📊 Exploring data analytics and predictive modelling
 - 💻 Building real-world projects and improving my development skills
